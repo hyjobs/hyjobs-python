@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hyjobs"
+dynamic = ["version"]
+description = "Official Python client for the HyJobs API: structured, deduplicated job postings from 11 European countries."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "HyJobs" }]
+keywords = ["jobs", "job postings", "jobs api", "job board", "job data", "europe", "recruitment", "hr", "webhooks"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Office/Business",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://hyjobs.io"
+Documentation = "https://hyjobs.io/documentation"
+Changelog = "https://hyjobs.io/changelog"
+Source = "https://github.com/hyjobs/hyjobs-python"
+Issues = "https://github.com/hyjobs/hyjobs-python/issues"
+
+[tool.hatch.version]
+path = "src/hyjobs/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hyjobs"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/hyjobs", "tests", "README.md", "LICENSE", "CHANGELOG.md"]
