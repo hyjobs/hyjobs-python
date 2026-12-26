@@ -14,7 +14,7 @@ The official Python client for the [HyJobs API](https://hyjobs.io): structured, 
 pip install hyjobs
 ```
 
-Python 3.9 or later.
+Python 3.10 or later.
 
 ## Quickstart
 

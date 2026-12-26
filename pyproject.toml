@@ -9,7 +9,7 @@ description = "Official Python client for the HyJobs API: structured, deduplicat
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "HyJobs" }]
 keywords = ["jobs", "job postings", "jobs api", "job board", "job data", "europe", "recruitment", "hr", "webhooks"]
 classifiers = [
